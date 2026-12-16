@@ -1,6 +1,6 @@
 # E-Commerce Sales & Customer Analysis
 
-## Project Requirements Document
+## Analytics Project Requirements Document
 
 Prepared by Tanushree Verma  |  Version 1.0  |  Draft
 
